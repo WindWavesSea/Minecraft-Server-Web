@@ -1,0 +1,26 @@
+# 宝塔站点配置模板：请替换域名、网站目录和 PHP-FPM 地址。
+# 如果宝塔已有 server 配置，请在站点“配置文件”中调整，不要嵌套 server 块。
+server {
+    listen 80;
+    server_name server.windwaves.top;
+    root /www/wwwroot/server.windwaves.top;
+    index index.php;
+
+    # 只允许 PHP 配置接口和首页执行；不执行上传目录中的 PHP。
+    location ~ ^/(index|config)\.php$ {
+        include fastcgi_params;
+        fastcgi_param SCRIPT_FILENAME $document_root$fastcgi_script_name;
+        # 根据宝塔中 PHP 版本替换为对应的 socket 或 127.0.0.1:端口。
+        fastcgi_pass unix:/tmp/php-cgi-74.sock;
+    }
+
+    location ~ \.php(?:/|$) { return 404; }
+
+    # 不直接提供配置和项目说明；配置内容仍会经 config.php 公开。
+    location ~* ^/(config\.json|README\.md|nginx\.conf\.example)$ { return 404; }
+    location ~ /\. { return 404; }
+
+    location / {
+        try_files $uri $uri/ =404;
+    }
+}

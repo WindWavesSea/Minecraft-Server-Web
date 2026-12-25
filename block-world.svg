@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice" shape-rendering="crispEdges">
+<rect width="1600" height="700" fill="#83bfd2"/><rect y="260" width="1600" height="240" fill="#a6d2cf"/><rect x="1140" y="75" width="100" height="100" fill="#f7e8ad"/>
+<g fill="#e6f2e7" opacity=".8"><path d="M120 95h110v25h45v25H95v-25h25zM630 65h100v20h55v25H605V85h25zM1300 200h130v20h55v25h-210v-25h25z"/></g>
+<path fill="#729b85" d="M0 385h100v-45h90v-55h110v45h70v65h100v-50h100v-70h100v-55h90v70h100v50h100v55h110v-60h85v-55h110v-55h95v65h95v55h110v80H0z"/>
+<path fill="#527e64" d="M0 450h130v-65h100v-40h90v55h110v60h105v-50h85v-45h110v45h80v45h130v-55h100v-45h100v55h120v40h100v-50h120v65H0z"/>
+<path fill="#6c8c50" d="M0 530h190v-55h180v45h150v-30h170v45h190v-50h160v40h200v-55h170v45h190v185H0z"/>
+<path fill="#567740" d="M0 555h190v-55h180v45h150v-30h170v45h190v-50h160v40h200v-55h170v45h190v160H0z"/>
+<path fill="#71533b" d="M0 585h190v-55h180v45h150v-30h170v45h190v-50h160v40h200v-55h170v45h190v130H0z"/><path fill="#5a4433" d="M0 640h150v-20h130v40h190v-25h190v35h180v-25h150v-25h170v40h200v-20h240v60H0z"/>
+<g fill="#896545"><path d="M40 600h35v15H40zM235 550h35v15h-35zM430 595h40v15h-40zM570 565h35v15h-35zM790 610h40v15h-40zM960 560h35v15h-35zM1150 600h35v15h-35zM1450 560h40v15h-40z"/></g>
+<g><path fill="#654b32" d="M305 330h35v160h-35zM1240 315h40v180h-40zM1435 350h30v140h-30z"/><path fill="#355e37" d="M250 300h40v-45h80v40h35v105H250zM1180 275h45v-45h75v40h45v120h-165zM1390 320h35v-40h65v35h35v100h-135z"/><path fill="#4d7945" d="M265 285h45v-35h50v45h35v55h-130zM1195 260h45v-35h50v40h40v65h-135zM1400 310h35v-35h45v35h35v55h-115z"/></g>
+<g transform="translate(845 340)"><path fill="#754a32" d="M0 70h155v130H0z"/><path fill="#a97c4d" d="M12 82h130v118H12z"/><path fill="#513b2b" d="M-20 70h195v20H-20zM0 50h155v20H0zM20 30h115v20H20zM40 10h75v20H40z"/><path fill="#493829" d="M65 130h35v70H65z"/><path fill="#b9d8cc" d="M20 105h28v28H20zM115 105h20v28h-20z"/><path fill="#e1b872" d="M0 145h12v8H0zM143 145h12v8h-12z"/></g>
+<g fill="#a2c46e"><path d="M95 555h35v6H95zM405 540h30v6h-30zM550 510h35v6h-35zM750 555h35v6h-35zM1090 540h30v6h-30zM1320 500h35v6h-35z"/></g>
+</svg>
